@@ -7,10 +7,10 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `int` number of occupants
 - 
 ## Administrative Data
-- 
-## Meta Data/ Additional Supported Fields
+- `string` x
+## Meta Data/ Additional Supported Fields 
 _These items are not necessary for every listing, but may exist and need to be stored somewhere._
-- 
+- `string` x
 ---
 ```
 This space may be used later to define apartments that were collected via a web scraper rather than posted by a
