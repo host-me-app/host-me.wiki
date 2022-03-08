@@ -13,6 +13,6 @@ _These items are not necessary for every listing, but may exist and need to be s
 - 
 ---
 ```
-This space may be used later to define apartments that were collected via a web scraper rather than posted by a HostMe user, a workflow
-that is not currently supported by our business model.
+This space may be used later to define apartments that were collected via a web scraper rather than posted by a
+HostMe user, a workflow that is not currently supported by our business model.
 ```
