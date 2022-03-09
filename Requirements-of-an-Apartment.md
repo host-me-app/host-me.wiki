@@ -7,7 +7,8 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `int` number of occupants
 - 
 ## Administrative Data
-- `string` x
+- `string` proprietor
+- `string` 
 ## Meta Data/ Additional Supported Fields 
 _These items are not necessary for every listing, but may exist and need to be stored somewhere._
 - `string` x
