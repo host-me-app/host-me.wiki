@@ -1,0 +1,1 @@
+I managed the validation of the email and the password. The user can create an account and authenticate via the main activity. I had some problems when testing the CI.
