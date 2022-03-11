@@ -3,12 +3,18 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `string` building name
 - `string` room #
 - `string` address
-- `float` monthly rent
-- `int` number of occupants
-- 
+- `number` monthly rent
+- `number` number of occupants
+- `boolean` furniture provided
+- `string` bathroom
+- `string` kitchen
+- `string` laundry
+- `boolean` pets allowed
+- `Image` preview photos
 ## Administrative Data
 - `string` proprietor
-- `string` 
+- `number` utilities cost
+- `string` minimum lease duration
 ## Meta Data/ Additional Supported Fields 
 _These items are not necessary for every listing, but may exist and need to be stored somewhere._
 - `string` x
