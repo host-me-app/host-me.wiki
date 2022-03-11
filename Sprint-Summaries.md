@@ -1,3 +1,4 @@
+_version préliminaire; on peut discuter_
 This page will contain sprint summaries in decreasing order from the most recent sprint down to Sprint 2.  
 When authoring a new summary, begin it with a large (h1) header `#` and the name "Sprint X" then add a note  
 below in plaintext indicating who was Scrum Master that week. For your individual summary, use a small (h3) header  
@@ -14,6 +15,7 @@ pas écrit
 ### Nathan  
 à être saisi
 ### Scott  
-TBD
+I worked on this course for a little more than 8 hours this week but don't feel like I met my development quota. I probably spent 2-3 of those hours  
+on logistical work in GitHub. From there, at least another 2 hours were spent reading documentation and designing the `apartment` schema, so the  remaining ~4 hours of actual development feel really inadequate. In future weeks, I'll do more upfront work during the weekend so I can have something to show at our Monday/ Wednesday meetings, which will also allow me to do cleanup work like code reviews/ edits on W & Th instead of doing the bulk of my  development during those times.
 ## host-me 2
 cette semaine nous avons fait quoi ?
