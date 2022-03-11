@@ -12,7 +12,8 @@ I made the design and implementation of the logIn page with the possibility to r
 ### Louise  
 à être écrit
 ### Nathan  
-à faire
+I did not manage to implement my tasks completely due to difficulties with the android implementation architecture and the understanding of the database.
+In hindsight, I should have learn more on both of these architectures. Next time, I ll learn more on both of these architetures to understand better how to implement it.
 ### Paul  
 à être saisi
 ### Scott  
