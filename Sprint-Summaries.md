@@ -6,7 +6,7 @@ summary below a medium (h2) header `##` and the title "host-me X". See below.
 
 # Sprint 2
 ### Jules  
-à compléter
+I made the design and implementation of the logIn page with the possibility to register or log to the application, the design and implementation of all the questions for the user to register. Many troubles with the CI and the tests ! It is ok locally but not on Cirrus.
 ### Louise  
 pas écrit
 ### Nathan  
