@@ -1,4 +1,4 @@
-_version préliminaire; on peut discuter_
+_version préliminaire; on peut discuter_  
 This page will contain sprint summaries in decreasing order from the most recent sprint down to Sprint 2.  
 When authoring a new summary, begin it with a large (h1) header `#` and the name "Sprint X" then add a note  
 below in plaintext indicating who was Scrum Master that week. For your individual summary, use a small (h3) header  
