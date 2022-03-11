@@ -1,5 +1,6 @@
 This page serves to document the structure of a HostMe residence listing in a more intuitive way than a DB schema.
 # Primary Information
+- `string` listing ID `format = proprietor_name_room#`
 - `string` building name
 - `string` room #
 - `string` address
@@ -10,14 +11,22 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `string` kitchen
 - `string` laundry
 - `boolean` pets allowed
-- `Image` preview photos
+- `array[Image]` preview photos
 ## Administrative Data
+- `boolean` available
 - `string` proprietor
 - `number` utilities cost
-- `string` minimum lease duration
+- `number` security deposit
+- `string` lease duration
+- `timestamp` current lease start date
+
+The `available` and `current lease start date` fields are mutually exclusive: there will only be a lease timestamp
+if the apartment is currently unavailable.
 ## Meta Data/ Additional Supported Fields 
 _These items are not necessary for every listing, but may exist and need to be stored somewhere._
-- `string` x
+- `timestamp` opening date
+- `array[string]` amenities
+- `array[string]` terms of residence
 ---
 ```
 This space may be used later to define apartments that were collected via a web scraper rather than posted by a
