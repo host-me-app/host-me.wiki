@@ -1,0 +1,1 @@
+I made the design and implementation of the logIn page with the possibility the possibility to register or log to the applicaiton, the design and implementation of all the questions for the user to register. Many troubles with the CI and the tests ! It is ok locally but no on Cirrus . 
