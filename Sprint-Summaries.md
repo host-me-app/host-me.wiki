@@ -10,7 +10,7 @@ Scrum Master: Louise
 ### Jules  
 I made the design and implementation of the logIn page with the possibility to register or log to the application, the design and implementation of all the questions for the user to register. Many troubles with the CI and the tests ! It is ok locally but not on Cirrus.
 ### Louise  
-à être écrit
+I managed to implement the bottom bar menu with the different fragments to access all the different features of our app but didn't have time to merge it on the main branch because of many issues with the CI and test coverage
 ### Nathan  
 I did not manage to implement my tasks completely due to difficulties with the android implementation architecture and the understanding of the database.
 In hindsight, I should have learn more on both of these architectures. Next time, I ll learn more on both of these architetures to understand better how to implement it.
