@@ -9,3 +9,15 @@ The menu page is organised like this:
 - in the java folder, all fragments are stored in a personalised ui folder, for exemple `ui/account/AccountFragment` and `ui/account/AccountViewModel`
 
 -> all of this is then used by the `MenuActivity`,that linked all of the fragments togethers via the navigation file and bind it with the bottom bar menu `nav_view`
+
+# Fragments
+
+## Search Fragment
+
+## Add Fragment
+
+## Favorites Fragment
+
+## Chat Fragment
+
+## Account Fragment
