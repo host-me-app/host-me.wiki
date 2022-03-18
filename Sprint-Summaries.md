@@ -15,6 +15,7 @@ I managed to merge the bottom bar menu feature with the main with CI and android
 ### Nathan  
 
 ### Paul  
+This week I finished the authentication part (email/password creation and login) via the app's registration form. I linked the main menu when the user logs in (so that he arrives on the right fragment of the application). I commented and tested my code to achieve maximum coverage and maintainability. I also helped Jules to debug the CI for the problem of displaying the buttons.
 
 ### Scott  
 
