@@ -8,7 +8,7 @@ summary below a medium (h2) header `##` and the title "host-me X". See below.
 # Sprint 3
 Scrum Master: Scott
 ### Jules  
-I fixed the issue with the CI. I have implemented the possibility to change your password in case your forgot it in the login page with a link sent to the address mail. Minor changes for cleaning the code, enable button and some other stuff like that. 
+I fixed the issue with the CI. I have implemented the possibility to change your password in case your forgot it in the login page with a link sent to the address mail. I also implemented tests for my implementations and reach a high coverage. And I made minor changes for cleaning the code, enable button and some other stuff like that. 
 
 ### Louise  
 I managed to merge the bottom bar menu feature with the main with CI and android tests passing. I also started to document myself for the new feature that I need to implement for sprint 4
