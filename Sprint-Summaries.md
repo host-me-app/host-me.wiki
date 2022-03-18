@@ -10,7 +10,7 @@ Scrum Master: Scott
 ### Jules  
 
 ### Louise  
-
+I managed to merge the bottom bar menu feature with the main with CI and android tests passing. I also started to document myself for the new feature that I need to implement for sprint 4
 ### Nathan  
 
 ### Paul  
