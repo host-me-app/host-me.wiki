@@ -1,6 +1,6 @@
 This page serves to document the structure of a HostMe residence listing in a more intuitive way than a DB schema.
 # Primary Information
-- `string` listing ID `format = proprietor_name_room#`
+- `string` listing ID
 - `string` building name
 - `string` room #
 - `string` address
