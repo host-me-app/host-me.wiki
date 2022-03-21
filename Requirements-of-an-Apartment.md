@@ -6,7 +6,7 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `string` address
 - `number` monthly rent
 - `number` number of occupants
-- `number` area
+- `number` area (m²)
 - `boolean` furniture provided
 - `string` bathroom
 - `string` kitchen
