@@ -12,7 +12,9 @@ I fixed the issue with the CI. I have implemented the possibility to change your
 
 ### Louise  
 I managed to merge the bottom bar menu feature with the main with CI and android tests passing. I also started to document myself for the new feature that I need to implement for sprint 4
-### Nathan  
+
+### Nathan
+This week, I worked on the pofile and the fact that the user can change his display name and email address. I almost finished but I still needed to writes more tests in order to have  better coverage.
 
 ### Paul  
 This week I finished the authentication part (email/password creation and login) via the app's registration form and merged it on the master branch. I linked the main menu when the user logs in (so that he arrives on the right fragment of the application). I commented and tested my code to achieve maximum coverage and maintainability. I also helped Jules to debug the CI for the problem of displaying the buttons (so it works properly now).
