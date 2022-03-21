@@ -18,7 +18,7 @@ I managed to merge the bottom bar menu feature with the main with CI and android
 This week I finished the authentication part (email/password creation and login) via the app's registration form and merged it on the master branch. I linked the main menu when the user logs in (so that he arrives on the right fragment of the application). I commented and tested my code to achieve maximum coverage and maintainability. I also helped Jules to debug the CI for the problem of displaying the buttons (so it works properly now).
 
 ### Scott  
-
+At the start of the sprint, we added some requirements to the user story I was working on regarding access to apartment listings. I added these to my open issue and began working on it, but realized that completing it didn't contribute to completing the prior task, so I separated these into distinct issues and finished working on defining apartment data in FireBase. The new requirements will be my task for the coming sprint.
 ## host-me 3
 _pour Scott_
 
