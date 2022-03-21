@@ -20,7 +20,9 @@ This week I finished the authentication part (email/password creation and login)
 ### Scott  
 At the start of the sprint, we added some requirements to the user story I was working on regarding access to apartment listings. I added these to my open issue and began working on it, but realized that completing it didn't contribute to completing the prior task, so I separated these into distinct issues and finished working on defining apartment data in FireBase. The new requirements will be my task for the coming sprint.
 ## host-me 3
-_pour Scott_
+This sprint, we settled into the process for completing issues and incorporating new features into the main repo. Jules, Louise, Nathan, and Paul all merged visible updates into the app, implementing login/ authentication, a navigation menu, and an editable profile page.
+
+We discovered a need to break up our current tasks/ issues into smaller components for better visibility of our progress and so each member doesn't seem to have an insurmountable weekly workload.
 
 # Sprint 2
 Scrum Master: Louise
@@ -36,4 +38,4 @@ I managed the validation of the email and the password. The user can create an a
 ### Scott  
 I worked on this course for a little more than 8 hours this week but don't feel like I met my development quota. I probably spent 2-3 of those hours on  logistical work in GitHub. From there, at least another 2 hours were spent reading documentation and designing the `apartment` schema, so the  remaining ~4 hours of actual development feel really inadequate. In future weeks, I'll do more upfront work during the weekend so I can have something to show at our Monday/ Wednesday meetings, which will also allow me to do cleanup work like code reviews/ edits on W & Th instead of doing the bulk of my  development during those times.
 ## host-me 2
-cette semaine nous avons fait quoi ?
+(Louise)
