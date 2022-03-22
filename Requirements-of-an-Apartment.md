@@ -18,7 +18,7 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `string` proprietor
 - `number` utilities cost
 - `number` security deposit
-- `string` lease duration
+- `number` lease duration (months)
 - `timestamp` current lease start date
 
 The `available` and `current lease start date` fields are mutually exclusive: there will only be a lease timestamp
