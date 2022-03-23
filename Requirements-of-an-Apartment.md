@@ -16,6 +16,7 @@ This page serves to document the structure of a HostMe residence listing in a mo
 ## Administrative Data
 - `boolean` available
 - `string` proprietor
+- `string` uid
 - `number` utilities cost
 - `number` security deposit
 - `number` lease duration (months)
