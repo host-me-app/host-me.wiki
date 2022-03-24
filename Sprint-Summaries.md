@@ -6,6 +6,17 @@ below in plaintext indicating who was Scrum Master that week. For your individua
 summary below a medium (h2) header `##` and the title "host-me X". See below.
 
 # Sprint 3
+Scrum Master: Jules
+### Jules  
+### Louise  
+This week task was implementing the chat feature! I spent halk of the week documenting myself and finding ways to implement it. Because I didn’t know exactly how I was going to make it, my task in the sprint backlog was no really precise and is going to take a lot more time than the average 8 hours per week. Now I can separate tasks more precisely I will do better for the next Sprint. This week, I setted up the Firebas cloud messaging and a lot of useful fragments/ classes to display users. 
+I will continue on the chat feature next week.
+### Nathan
+### Paul  
+### Scott  
+## host-me 3
+
+# Sprint 3
 Scrum Master: Scott
 ### Jules  
 I fixed the issue with the CI. I have implemented the possibility to change your password in case your forgot it in the login page with a link sent to the address mail. I also implemented tests for my implementations and reach a high coverage. And I made minor changes for cleaning the code, enable button and some other stuff like that. 
