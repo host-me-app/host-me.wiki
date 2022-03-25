@@ -13,7 +13,9 @@ This week I implemented the scrolling view to see all the apartments. When you l
 ### Louise  
 This week task was implementing the chat feature! I spent halk of the week documenting myself and finding ways to implement it. Because I didn’t know exactly how I was going to make it, my task in the sprint backlog was no really precise and is going to take a lot more time than the average 8 hours per week. Now I can separate tasks more precisely I will do better for the next Sprint. This week, I set up the Firebase cloud messaging and a lot of useful fragments/ classes to display users. 
 I will continue on the chat feature next week.
+
 ### Nathan
+This week I worked on the profile page I manage to  finish it but it tooks almost 2 full days. Next week I should estimate better the time of a task.
 ### Paul  
 This week I cleaned up the tests that called the api in the master to avoid problems with the CI. I started to implement the wallet: the user can import his residence permit document, change it and download it from any device on which he is connected. So the documents are accessible from any account and are never lost.
 ### Scott  
