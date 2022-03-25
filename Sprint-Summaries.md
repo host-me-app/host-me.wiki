@@ -13,7 +13,7 @@ This week task was implementing the chat feature! I spent halk of the week docum
 I will continue on the chat feature next week.
 ### Nathan
 ### Paul  
-This week I cleaned up the tests that called the api in the master to avoid problems with the IC. I started to implement the wallet: the user can import his residence permit document, change it and download it from any device on which he is connected. So the documents are accessible from any account and are never lost.
+This week I cleaned up the tests that called the api in the master to avoid problems with the CI. I started to implement the wallet: the user can import his residence permit document, change it and download it from any device on which he is connected. So the documents are accessible from any account and are never lost.
 ### Scott  
 ## host-me 4
 
