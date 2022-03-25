@@ -17,7 +17,7 @@ I will continue on the chat feature next week.
 ### Paul  
 This week I cleaned up the tests that called the api in the master to avoid problems with the CI. I started to implement the wallet: the user can import his residence permit document, change it and download it from any device on which he is connected. So the documents are accessible from any account and are never lost.
 ### Scott  
-This sprint I worked on the form for creating apartments from the Add pane and added more functionality to the container class for apartment data. I still need to work out the handling of some Firebase data types that aren't native to Java, but my focus for now is on the many UI components needed for the form. 
+This sprint I worked on the form for creating apartments from the Add pane and added more functionality to the container class for apartment data. I wasn't able to make a large amount of progress on the UI as this is my first issue implementing UI features and another group project demanded most of my time this week. I still need to work out the handling of some Firebase data types that aren't native to Java, but my focus for now is on the many UI components needed for the form. 
 ## host-me 4
 
 # Sprint 3
