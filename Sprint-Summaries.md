@@ -8,6 +8,8 @@ summary below a medium (h2) header `##` and the title "host-me X". See below.
 # Sprint 4
 Scrum Master: Jules
 ### Jules  
+This week I implemented the scrolling view to see all the apartments. When you log in you have access to apartments. I also implemented the function such that every time a person signUp into the app, we have his information on the database of Firebase.
+
 ### Louise  
 This week task was implementing the chat feature! I spent halk of the week documenting myself and finding ways to implement it. Because I didn’t know exactly how I was going to make it, my task in the sprint backlog was no really precise and is going to take a lot more time than the average 8 hours per week. Now I can separate tasks more precisely I will do better for the next Sprint. This week, I setted up the Firebas cloud messaging and a lot of useful fragments/ classes to display users. 
 I will continue on the chat feature next week.
