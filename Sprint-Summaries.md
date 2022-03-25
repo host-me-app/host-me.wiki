@@ -11,12 +11,13 @@ Scrum Master: Jules
 This week I implemented the scrolling view to see all the apartments. When you log in you have access to apartments. I also implemented the function such that every time a person signUp into the app, we have his information on the database of Firebase.
 
 ### Louise  
-This week task was implementing the chat feature! I spent halk of the week documenting myself and finding ways to implement it. Because I didn’t know exactly how I was going to make it, my task in the sprint backlog was no really precise and is going to take a lot more time than the average 8 hours per week. Now I can separate tasks more precisely I will do better for the next Sprint. This week, I setted up the Firebas cloud messaging and a lot of useful fragments/ classes to display users. 
+This week task was implementing the chat feature! I spent halk of the week documenting myself and finding ways to implement it. Because I didn’t know exactly how I was going to make it, my task in the sprint backlog was no really precise and is going to take a lot more time than the average 8 hours per week. Now I can separate tasks more precisely I will do better for the next Sprint. This week, I set up the Firebase cloud messaging and a lot of useful fragments/ classes to display users. 
 I will continue on the chat feature next week.
 ### Nathan
 ### Paul  
 This week I cleaned up the tests that called the api in the master to avoid problems with the CI. I started to implement the wallet: the user can import his residence permit document, change it and download it from any device on which he is connected. So the documents are accessible from any account and are never lost.
 ### Scott  
+This sprint I worked on the form for creating apartments from the Add pane and added more functionality to the container class for apartment data. I still need to work out the handling of some Firebase data types that aren't native to Java, but my focus for now is on the many UI components needed for the form. 
 ## host-me 4
 
 # Sprint 3
