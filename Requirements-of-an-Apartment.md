@@ -3,7 +3,9 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `string` listing ID
 - `string` building name
 - `string` room #
-- `string` address
+- `string` street address
+  - `number` NPA
+  - `string` locality
 - `number` monthly rent
 - `number` number of beds
 - `number` area (m²)
