@@ -15,6 +15,7 @@ I did mostly the UI of the chat page, with the ability to click on a contact to 
 ### Nathan
 
 ### Paul  
+This week I refactored and structured the wallet to add and upload all the documents needed when looking for a place to live. I reconfigured the storage rules on firebase. I am currently configuring firebase emulator on continuous integration. Firestore works fine on the emulator but I am having problems with authentication.
 
 ### Scott  
 
