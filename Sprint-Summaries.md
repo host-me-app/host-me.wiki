@@ -15,10 +15,9 @@ I did mostly the UI of the chat page, with the ability to click on a contact to 
 ### Nathan
 
 ### Paul  
-This week I refactored and structured the wallet to add and upload all the documents needed when looking for a place to live. I reconfigured the storage rules on firebase. I am currently configuring firebase emulator on continuous integration. Firestore works fine on the emulator but I am having problems with authentication.
 
 ### Scott  
-
+This sprint was very rough for me since a minor infection from the week before intensified, causing me to lose a lot of time to seek treatment. I implemented a first draft UI for the apartment form which I will be renovating this coming sprint. The current version can submit a complete apartment document to Firebase but does not yet do data validation or image upload.
 ## host-me 5
 
 # Sprint 4
