@@ -12,7 +12,9 @@ Scrum Master: Paul
 ### Louise  
 This week was a good week in the sense that I knew exactly what I needed to do and had a good structure for all the steps. 
 I did mostly the UI of the chat page, with the ability to click on a contact to be transfered to this said page. Overall the workflow was great and everything was merged by thursday. Next week I will continue with the chat by implementing the firebase and finally be able to send messages.
+
 ### Nathan
+This week was nice but I did not manage to do everything I wanted, I implemented the image uploading from camera and gallery but I was not able to upload the image on the database. Since I seperated it into tasks, it was great that I could still do a PR for the first part.
 
 ### Paul  
 
