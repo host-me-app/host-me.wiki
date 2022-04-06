@@ -1,6 +1,6 @@
 ## Step 1:
 
-Download ans install Node.js on your computer : `https://nodejs.org/en/download/`
+Download ans install Node.js on your computer : https://nodejs.org/en/download/
 
 ## Step 2:
 
