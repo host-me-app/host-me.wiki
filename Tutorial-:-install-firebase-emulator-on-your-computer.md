@@ -25,7 +25,7 @@ Run `firebase init` on your terminal
 
 - Run `firebase emulators:start` to simply start the emulator.
 - If you want to import the data saved in the directory `emulated-firebase`, add the flag `--import ./emulated-firebase` to the previous command
-- If you want to save data when you exit the emulator add the flag `--export-on-exit` to the previous command (be careful if you want to run `gradlew connectedCheck and you use this flag, the data tested will be saved and the continuous integration will fail)
+- If you want to save data when you exit the emulator add the flag `--export-on-exit` to the previous command (be careful if you want to run `gradlew connectedCheck` and you use this flag, the data tested will be saved and the continuous integration will fail)
 
 ## Additional support:
 
