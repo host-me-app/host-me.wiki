@@ -15,4 +15,14 @@ Open your terminal and execute the following command : `npm install -g firebase-
 
 Run `firebase init` on your terminal
 
-To be continued...
+- Press Y and press enter
+- Select (by using the keyboard arrows and pressing space to select) Firestore, Storage and Emulators and press enter
+- Accept the default settings until you reach Emulators Setup by pressing enter
+- Select (by using the keyboard arrows and pressing space to select) Authentication, Firestore and Storage emulators and press enter
+- Accept the default settings until you reach the end of the procedure
+
+## Step 5:
+
+Run `firebase emulators:start`to simply start the emulator.
+If you want to import the data saved in the directory `emulated-firebase`, add the flag `--import ./emulated-firebase` to the previous command
+If you want to save data when you exit the emulator add the flag `--export-on-exit` to the previous command (be careful if you want to run `gradlew connectedCheck and you use this flag, the data tested will be saved and the continuous integration will fail)
