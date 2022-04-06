@@ -15,10 +15,11 @@ Open your terminal and execute the following command : `npm install -g firebase-
 
 Run `firebase init` on your terminal
 
-- Press Y and press enter
-- Select (by using the keyboard arrows and pressing space to select) Firestore, Storage and Emulators and press enter
-- Accept the default settings until you reach Emulators Setup by pressing enter
-- Select (by using the keyboard arrows and pressing space to select) Authentication, Firestore and Storage emulators and press enter
+- Press Y and press ↵ Enter
+- Select our firebase project (host-me-9072b) and press ↵ Enter
+- Select (by using the keyboard arrows and pressing space to select) Firestore, Storage and Emulators and press ↵ Enter
+- Accept the default settings until you reach Emulators Setup by pressing ↵ Enter
+- Select (by using the keyboard arrows and pressing space to select) Authentication, Firestore and Storage emulators and press ↵ Enter
 - Accept the default settings until you reach the end of the procedure
 
 ## Step 5:
