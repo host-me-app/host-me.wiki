@@ -15,6 +15,7 @@ This week task was being able to send and receive a message in the chatActivity 
 ### Nathan
 
 ### Paul  
+This week I finished setting up the firebase emulator, added the tests to reach 80% coverage and fixed some display bugs and add a beautiful logo.
 
 ### Scott  
 
