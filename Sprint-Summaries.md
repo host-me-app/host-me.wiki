@@ -11,7 +11,7 @@ Scrum Master: Nathan
 ### Jules  
 
 ### Louise  
-
+This week task was being able to send and receive a message in the chatActivity I created last week. the messages are stored in firebase. Spend time on a silly error that could have been resolved sooner so I had less time to implement tests which I will improve for the next sprints.
 ### Nathan
 
 ### Paul  
