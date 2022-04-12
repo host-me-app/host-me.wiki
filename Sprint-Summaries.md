@@ -12,7 +12,9 @@ Scrum Master: Nathan
 
 ### Louise  
 This week task was being able to send and receive a message in the chatActivity I created last week. the messages are stored in firebase. Spend time on a silly error that could have been resolved sooner so I had less time to implement tests which I will improve for the next sprints.
+
 ### Nathan
+This week I implemented the fact that we can add a profile picture in the database, however there are still some refactoring that I need to do.
 
 ### Paul  
 This week I finished setting up the firebase emulator, added the tests to reach 80% coverage and fixed some display bugs and add a beautiful logo.
@@ -20,6 +22,7 @@ This week I finished setting up the firebase emulator, added the tests to reach 
 ### Scott  
 
 ## host-me 6
+
 
 # Sprint 5
 Scrum Master: Paul
