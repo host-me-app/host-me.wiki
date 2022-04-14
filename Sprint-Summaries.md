@@ -18,7 +18,7 @@ Scrum Master: Louise
 ### Scott  
 With midterm exams on both Monday and Tuesday, all of my weekend time and those two days were consumed by test preparation, leaving me only Wednesday and Thursday to do development. Still, during that time I was able to implement the functional changes required of the add form. Now I just need to add the aesthetic/ maintainability updates, which I should be able to do this holiday in place of the usual sprint meeting.
 ## host-me 7  
-
+(Louise)
 # Sprint 6
 Scrum Master: Nathan
 
@@ -36,7 +36,7 @@ This week I finished setting up the firebase emulator, added the tests to reach 
 ### Scott  
 While I continued refactoring the add form this week, much of my time went into resolving conflicts between the parallel developments of apartment objects. The merge conflicts weren't too bad as the two representations primarily use/ interact with different files, but the behavioral conflicts were plentiful. When the first version of the form went in to the main branch, these issues were all resolved.
 ## host-me 6
-
+(Nathan)
 
 # Sprint 5
 Scrum Master: Paul
@@ -54,7 +54,7 @@ This week was nice but I did not manage to do everything I wanted, I implemented
 ### Scott  
 This sprint was very rough for me since a minor infection from the week before intensified, causing me to lose a lot of time to seek treatment. I implemented a first draft UI for the apartment form which I will be renovating this coming sprint. The current version can submit a complete apartment document to Firebase but does not yet do data validation or image upload.
 ## host-me 5
-
+(Paul)
 # Sprint 4
 Scrum Master: Jules
 ### Jules  
@@ -71,7 +71,7 @@ This week I cleaned up the tests that called the api in the master to avoid prob
 ### Scott  
 This sprint I worked on the form for creating apartments from the Add pane and added more functionality to the container class for apartment data. I wasn't able to make a large amount of progress on the UI as this is my first issue implementing UI features and another group project demanded most of my time this week. I still need to work out the handling of some Firebase data types that aren't native to Java, but my focus for now is on the many UI components needed for the form. 
 ## host-me 4
-
+(Jules)
 # Sprint 3
 Scrum Master: Scott
 ### Jules  
