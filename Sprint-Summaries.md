@@ -5,6 +5,20 @@ below in plaintext indicating who was Scrum Master that week. For your individua
 `###` followed by your name and enter your summary below in plaintext. The Scrum Master will author the overall  
 summary below a medium (h2) header `##` and the title "host-me X". See below.
 
+# Sprint 7  
+Scrum Master: Louise  
+### Jules  
+
+### Louise  
+
+### Nathan  
+
+### Paul  
+
+### Scott  
+With midterm exams on both Monday and Tuesday, all of my weekend time and those two days were consumed by test preparation, leaving me only Wednesday and Thursday to do development. Still, during that time I was able to implement the functional changes required of the add form. Now I just need to add the aesthetic/ maintainability updates, which I should be able to do this holiday in place of the usual sprint meeting.
+## host-me 7  
+
 # Sprint 6
 Scrum Master: Nathan
 
@@ -20,7 +34,7 @@ This week I implemented the fact that we can add a profile picture in the databa
 This week I finished setting up the firebase emulator, added the tests to reach 80% coverage and fixed some display bugs and add a beautiful logo.
 
 ### Scott  
-
+While I continued refactoring the add form this week, much of my time went into resolving conflicts between the parallel developments of apartment objects. The merge conflicts weren't too bad as the two representations primarily use/ interact with different files, but the behavioral conflicts were plentiful. When the first version of the form went in to the main branch, these issues were all resolved.
 ## host-me 6
 
 
