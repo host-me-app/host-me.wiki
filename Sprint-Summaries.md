@@ -8,7 +8,7 @@ summary below a medium (h2) header `##` and the title "host-me X". See below.
 # Sprint 7  
 Scrum Master: Louise  
 ### Jules  
-This week, I added a favourite button on every apartments in the recyclerView such that a user can like apartments. A user can see its favourite apartments he liked in the favorite category. I also implemented the backend of this functionnality, when a user likes apartments, there are saved in the database. I added the saved state of the buttons such that when a user log out or close the application, its choices are saved and will be displayed as before when he will login again. The last part was to link the recyclerView and the favorite category. When a user removes an apartment in its favorites, the recyclerView is updated to uncheck the removed apartment in the recyclerView
+This week, I added a favourite button on every apartments in the recyclerView such that a user can like apartments. A user can see its favourite apartments he liked in the favorite category. I also implemented the backend of this functionnality, when a user likes apartments, there are saved in the database. I added the saved state of the buttons such that when a user log out or close the application, its choices are saved and will be displayed as before when he will login again. The last part was to link the recyclerView and the favorite category. When a user removes an apartment in its favorites, the recyclerView is updated to uncheck the corresponding apartment in the recyclerView and vice versa.
 ### Louise  
 
 ### Nathan  
