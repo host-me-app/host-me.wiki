@@ -41,7 +41,7 @@ While I continued refactoring the add form this week, much of my time went into 
 # Sprint 5
 Scrum Master: Paul
 ### Jules  
-I implemented the filters to be able to choose more precise apartments. I added the possibility to contact the owner of an apartment. And finally, I added the  
+I implemented the filters to be able to choose more precise apartments, there is a search filter for street name, NPA, etc..., and 2 range bar for the price and area filters. I added the possibility to contact the owner of an apartment. And finally, I added the possibility to click on every apartment to see more details about it. 
 ### Louise  
 This week was a good week in the sense that I knew exactly what I needed to do and had a good structure for all the steps. 
 I did mostly the UI of the chat page, with the ability to click on a contact to be transfered to this said page. Overall the workflow was great and everything was merged by thursday. Next week I will continue with the chat by implementing the firebase and finally be able to send messages.
