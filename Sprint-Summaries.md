@@ -18,7 +18,7 @@ Scrum Master: Scott
 ### Scott  
 
 ## host-me 8
-(Scoot)
+(Scott)
 
 
 # Sprint 7  
