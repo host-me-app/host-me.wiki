@@ -13,7 +13,8 @@ This week, I added a favourite button on every apartments in the recyclerView su
 This week, my task was to add recent conversations in the messages menu and be able to click on a recent convo to switch from the message menu to the chat activity with the choosen user. For this task, I created a new collection on the database called conversations, to store the receiver and sender uid and the last message send (to be able to see it on the message menu). the task in itself was pretty feasible for this week but I accountered some difficulties/ bugs that took me a lot more time than expected. One of the main problem was the fact that i wanted to send data on the firebase but this particular data was not yet retreived (using Tasks) so the field on the database was always null. I didn't have the time to make proper tests so I will extend my task for next week sprint.
 ### Nathan  
 
-### Paul  
+### Paul
+During this sprint, I implemented the Google Maps api on both the Google Cloud Console and the android project. I added a map centered on the apartment location on each CardView when clicking on an apartment and added two position markers (one on the selected apartment location and one on the university location). The user can zoom in, move around and open the map in the Google Maps application.
 
 ### Scott  
 With midterm exams on both Monday and Tuesday, all of my weekend time and those two days were consumed by test preparation, leaving me only Wednesday and Thursday to do development. Still, during that time I was able to implement the functional changes required of the add form. Now I just need to add the aesthetic/ maintainability updates, which I should be able to do this holiday in place of the usual sprint meeting.
