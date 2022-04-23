@@ -5,6 +5,22 @@ below in plaintext indicating who was Scrum Master that week. For your individua
 `###` followed by your name and enter your summary below in plaintext. The Scrum Master will author the overall  
 summary below a medium (h2) header `##` and the title "host-me X". See below.
 
+# Sprint 8 
+Scrum Master: Scott
+### Jules  
+
+### Louise  
+
+### Nathan  
+
+### Paul
+
+### Scott  
+
+## host-me 8
+(Scoot)
+
+
 # Sprint 7  
 Scrum Master: Louise  
 ### Jules  
