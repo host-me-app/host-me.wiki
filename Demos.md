@@ -12,7 +12,8 @@ Roadmap:
 
 ## Finding a favorite apartment and providing a document requested by the owner. _Sprint 8_  
 _A common complaint of students here in Lausanne is the difficulty of finding housing when they arrive in the city for their studies. The information  about the local residences is very disconnected, being separated onto the websites of many different providers, and the response rate of the property  owners is frighteningly low. To address this issue plaguing so many of our peers, we at Host Me have developed a centralized platform that pulls this sparse information into one location where our users can communicate directly with their future landlords in real time._  
-The student from Mauritius 
+The student from Mauritius
+  
 Logged in on Search page:  
 - 1007 -> Cèdres -> Favorites
 - see map -> view
