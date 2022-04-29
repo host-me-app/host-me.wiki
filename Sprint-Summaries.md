@@ -8,7 +8,7 @@ summary below a medium (h2) header `##` and the title "host-me X". See below.
 # Sprint 8 
 Scrum Master: Scott
 ### Jules  
-
+This week I worked on the call from user to user/owner. First of all a button is available in the chat activity. When you click on it you join a room and it sends a notification to the concerned user. This called user can join this room. 
 ### Louise  
 This week I worked mainly on resolving some problem with the conversation feature and doing tests for this feature since it is a big part of the code and needed coverage. I did not know how to use the emulated firebase correctly at first and some features didn"t worked like supposed to but Paul explain to us how it worked and I was able to do most of the testing. The problem with the message not showing when send via the appartement page is now resolved (some problem with the infos put in the extra for the Intent of chat) but now, I have to check the linking between appartment and chat because there is some bug with my new implementation of conversations. I will do this next week, with the implementation of push notifications.
 
