@@ -13,7 +13,8 @@ I implemented the video, microphone necessary for a call. I also implemented not
 ### Louise  
 This week I worked mainly on resolving some problem with the conversation feature and doing tests for this feature since it is a big part of the code and needed coverage. I did not know how to use the emulated firebase correctly at first and some features didn"t worked like supposed to but Paul explain to us how it worked and I was able to do most of the testing. The problem with the message not showing when send via the appartement page is now resolved (some problem with the infos put in the extra for the Intent of chat) but now, I have to check the linking between appartment and chat because there is some bug with my new implementation of conversations. I will do this next week, with the implementation of push notifications.
 
-### Nathan  
+### Nathan
+This week I worked on a feature that when adding a document in the wallet, the user can pick an expiration date (added through a calendar option) and the date is link to the sepecific document. This feature will have later a purpose of tracking documents for the user and to remind him that he need to re-update his documents. In this feature, I had some trouble with the testing so it will be one of my tasks next week.
 
 ### Paul
 This week I set up a street view on the location of each apartment and I reorganized the CardViews to choose between map and street view. I implemented a feature that allows you to turn 360° around the street view using the rotation sensor of the phone. Finally, I added the possibility to choose a university when creating the account and so a marker is added on the map to see the distance between the apartment and your university. A button has also been added to open the map in the Google Maps application and allow the users to check their daily route time.
