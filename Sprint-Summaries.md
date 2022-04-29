@@ -15,6 +15,7 @@ This week I worked mainly on resolving some problem with the conversation featur
 ### Nathan  
 
 ### Paul
+This week I set up a street view on the location of each apartment and I reorganized the CardViews to choose between map and street view. I implemented a feature that allows you to turn 360° around the street view using the rotation sensor of the phone. Finally, I added the possibility to choose a university when creating the account and so a marker is added on the map to see the distance between the apartment and your university. A button has also been added to open the map in the Google Maps application and allow the users to check their daily route time.
 
 ### Scott  
 
