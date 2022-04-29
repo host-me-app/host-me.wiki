@@ -19,7 +19,7 @@ This week I worked mainly on resolving some problem with the conversation featur
 This week I set up a street view on the location of each apartment and I reorganized the CardViews to choose between map and street view. I implemented a feature that allows you to turn 360° around the street view using the rotation sensor of the phone. Finally, I added the possibility to choose a university when creating the account and so a marker is added on the map to see the distance between the apartment and your university. A button has also been added to open the map in the Google Maps application and allow the users to check their daily route time.
 
 ### Scott  
-
+This sprint I finished the new UI of the add form and spent a looong time fixing the behavior and merge conflicts so I could finally push it to the main branch. Because I am still writing tests to reach adequate levels of coverage, the change has not yet been incorporated, but the feature itself is complete. Nearly 4 hours of my time were devoted to setting up the test dependencies, issues with connecting my personal mobile device to Android Studio, and preparing demo material.
 ## host-me 8
 (Scott)
 
