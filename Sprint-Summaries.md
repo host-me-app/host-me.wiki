@@ -16,6 +16,7 @@ Scrum Master: Jules
 ### Scott
 
 ### Jules
+I had a bug in the previous version of the call feature, the display was ok, the notifications too but the user couldn't see each other on the phone. Since I don't have an android device to test if it is working it was hard, but Paul helped me on that. Finally I managed to find the bug. The video call is now functional. I also implemented the possibility for the user to stay online until they log out. I also had to fix a bug on the CI to test the calls. 
 
 # Sprint 8 
 Scrum Master: Scott
