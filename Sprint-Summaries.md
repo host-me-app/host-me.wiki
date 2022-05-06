@@ -12,6 +12,8 @@ Scrum Master: Jules
 ### Nathan 
 
 ### Paul
+During this sprint I initialized the GPS on the application and added an option to filter the apartments around the user's location within a radius that he can define as he wishes.
+I also helped jules to debug his code for the implementation of video/audio calls with Agora.
 
 ### Scott
 
