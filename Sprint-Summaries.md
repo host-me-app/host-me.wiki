@@ -15,8 +15,8 @@ Scrum Master: Jules
 During this sprint I initialized the GPS on the application and added an option to filter the apartments around the user's location within a radius that he can define as he wishes.
 I also helped jules to debug his code for the implementation of video/audio calls with Agora.
 
-### Scott
-
+### Scott  
+I finished writing my tests for the add form, and spent a couple hours debugging differences in test results between my local environment and the CI. In the process, I moved all of our tests that don't use UI components or external dependencies into a unit testing directory. Despite using every UI component in the tests - and therefore using all of the fragment's methods - this did not achieve complete code coverage, so I will continue to add some tests that take different execution paths to try to understand the CI's evaluation of the testing.
 ### Jules
 I had a bug in the previous version of the call feature, the display was ok, the notifications too but the user couldn't see each other on the phone. Since I don't have an android device to test if it is working it was hard, but Paul helped me on that. Finally I managed to find the bug. The video call is now functional. I also implemented the possibility for the user to stay online until they log out. I also had to fix a bug on the CI to test the calls. 
 
@@ -37,7 +37,7 @@ This week I set up a street view on the location of each apartment and I reorgan
 ### Scott  
 This sprint I finished the new UI of the add form and spent a looong time fixing the behavior and merge conflicts so I could finally push it to the main branch. Because I am still writing tests to reach adequate levels of coverage, the change has not yet been incorporated, but the feature itself is complete. Nearly 4 hours of my time were devoted to setting up the test dependencies, issues with connecting my personal mobile device to Android Studio, and preparing demo material.
 ## host-me 8
-(Scott)
+This sprint we were able to merge 5 PRs, and with the addition of features that adequately utilize some device sensors, we've met all of the project requirements. Now we'll turn to cleaning up existing code and adding some more usability to the current features.
 
 
 # Sprint 7  
