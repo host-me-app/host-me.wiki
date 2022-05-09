@@ -8,7 +8,7 @@ summary below a medium (h2) header `##` and the title "host-me X". See below.
 Scrum Master: Jules
 
 ### Louise
-
+I started working on sending notifications when we receive a new message but my work was not effective at all and I was not able to push anything on the master which I regret. My PR was way to big with some bugs I didn't find any solutions + I had a midterm on Friday so I wasn't able to work as effectively as the past weeks. I will do better next week.
 ### Nathan 
 
 ### Paul
