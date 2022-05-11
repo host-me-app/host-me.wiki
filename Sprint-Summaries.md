@@ -4,7 +4,22 @@ When authoring a new summary, begin it with a large (h1) header `#` and the name
 below in plaintext indicating who was Scrum Master that week. For your individual summary, use a small (h3) header  
 `###` followed by your name and enter your summary below in plaintext. The Scrum Master will author the overall  
 summary below a medium (h2) header `##` and the title "host-me X". See below.
-# Sprint 8 
+# Sprint 10  
+Scrum Master: Paul  
+
+### Louise  
+
+### Jules  
+
+### Nathan  
+
+### Paul  
+
+### Scott  
+
+## host-me 10  
+
+# Sprint 9 
 Scrum Master: Jules
 
 ### Louise
@@ -18,7 +33,9 @@ I also helped jules to debug his code for the implementation of video/audio call
 ### Scott  
 I finished writing my tests for the add form, and spent a couple hours debugging differences in test results between my local environment and the CI. In the process, I moved all of our tests that don't use UI components or external dependencies into a unit testing directory. Despite using every UI component in the tests - and therefore using all of the fragment's methods - this did not achieve complete code coverage, so I will continue to add some tests that take different execution paths to try to understand the CI's evaluation of the testing.
 ### Jules
-I had a bug in the previous version of the call feature, the display was ok, the notifications too but the user couldn't see each other on the phone. Since I don't have an android device to test if it is working it was hard, but Paul helped me on that. Finally I managed to find the bug. The video call is now functional. I also implemented the possibility for the user to stay online until they log out. I also had to fix a bug on the CI to test the calls. 
+I had a bug in the previous version of the call feature, the display was ok, the notifications too but the user couldn't see each other on the phone. Since I don't have an android device to test if it is working it was hard, but Paul helped me on that. Finally I managed to find the bug. The video call is now functional. I also implemented the possibility for the user to stay online until they log out. I also had to fix a bug on the CI to test the calls.  
+## host-me 9
+(Jules)
 
 # Sprint 8 
 Scrum Master: Scott
