@@ -24,7 +24,9 @@ Scrum Master: Jules
 
 ### Louise
 I started working on sending notifications when we receive a new message but my work was not effective at all and I was not able to push anything on the master which I regret. My PR was way to big with some bugs I didn't find any solutions + I had a midterm on Friday so I wasn't able to work as effectively as the past weeks. I will do better next week.
+
 ### Nathan 
+I worked on the tests for the expiration date and the reminders. I achieved 100% coverage on my PR! I had some trouble with the implementation of the reminders, for the moment it doesn't work but I will try to fix this issue next week.
 
 ### Paul
 During this sprint I initialized the GPS on the application and added an option to filter the apartments around the user's location within a radius that he can define as he wishes.
