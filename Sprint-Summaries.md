@@ -10,7 +10,7 @@ Scrum Master: Paul
 ### Louise  
 
 ### Jules  
-
+This week I managed to fix the back buttons actions and remove the ones we created to use only the one of the device. The back buttons actions were not logics. I I also changed all the calls to the database since it wasn't consistent between the different parts of the code. 
 ### Nathan  
 
 ### Paul  
