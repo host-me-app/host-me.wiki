@@ -16,6 +16,7 @@ This week I managed to fix the back buttons actions and remove the ones we creat
 This sprint I was working on the reminders for the expiration date of the documents in the wallet. Since in-app messaging was not working great, I decided to refractor what I was previously doing and insted use notifications and scheduled ones. I manage to implement it and it works well. I also did some test to have a 100% coverage on my PR.
 
 ### Paul  
+This week I have set up a rating system for the apartments. So, when a user visits an apartment, he can give notes for each part and come back to the apartments he has bookmarked for example to change a note according to more recent visits or to make his final choice according to these notes.
 
 ### Scott  
 
