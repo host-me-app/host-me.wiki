@@ -8,7 +8,7 @@ summary below a medium (h2) header `##` and the title "host-me X". See below.
 Scrum Master: Paul  
 
 ### Louise  
-
+This week was really great for me. I manage to do small pull requests and structure my work for easily. I solved a really anoying problem with the chat, when we wanted to send a message via the contact user of the appartement. I restructure my call to the database using a user manager that allows me to not use tasks anymore that caused some problems and restricted me in writting code. I also implemented the notifications of new messages, based on what Jules did for the code. For next week I have to code the fact that we are send to the chatActivity when we click on the notification and also the profile/contact page when we click on info in the chat.
 ### Jules  
 This week I managed to fix the back buttons actions and remove the ones we created to use only the one of the device. The back buttons actions were not logics. I created errors messages to display to the user when he enters some texts or does an action, such that he knows what he is doing wrong depending on his actions. I also changed all the calls to the database since it wasn't consistent between the different parts of the code. 
 
