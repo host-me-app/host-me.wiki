@@ -19,9 +19,9 @@ This sprint I was working on the reminders for the expiration date of the docume
 This week I have set up a rating system for the apartments. So, when a user visits an apartment, he can give notes for each part and come back to the apartments he has bookmarked for example to change a note according to more recent visits or to make his final choice according to these notes. I also corrected a part of the user interface because there were some problems due to other PR.
 
 ### Scott  
-
+This week went rather well. I only implemented a small partial feature, but it took very little testing/ adjustment to get it working and merge-ready. I ran into some testing issues on the CI when creating my PR, but after removing any interrupt-invoking methods, the tests worked once again. Next I'll just need to add some live updating/ view notification, and then I'll have the much larger task of implementing a new editable UI and view adapter.
 ## host-me 10  
-
+(Paul)
 # Sprint 9 
 Scrum Master: Jules
 
