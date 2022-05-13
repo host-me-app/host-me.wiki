@@ -11,7 +11,9 @@ Scrum Master: Paul
 
 ### Jules  
 This week I managed to fix the back buttons actions and remove the ones we created to use only the one of the device. The back buttons actions were not logics. I created errors messages to display to the user when he enters some texts or does an action, such that he knows what he is doing wrong depending on his actions. I also changed all the calls to the database since it wasn't consistent between the different parts of the code. 
+
 ### Nathan  
+This sprint I was working on the reminders for the expiration date of the documents in the wallet. Since in-app messaging was not working great, I decided to refractor what I was previously doing and insted use notifications and scheduled ones. I manage to implement it and it works well. I also did some test to have a 100% coverage on my PR.
 
 ### Paul  
 
