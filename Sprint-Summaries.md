@@ -10,7 +10,7 @@ Scrum Master: Nathan
 ### Louise  
 
 ### Jules  
-
+I have disabled the video call button when user is offline such that he is not able to call everyone and make the app crash. I also debugged the images in the recyclerView of the apartments : when we clicked on it we had a different image displayed. The favorite section has bugs too when we used the filters on the apartments, it added/removed some of them in the favorite section, I managed to fix this (important) problem. 
 ### Nathan  
 
 ### Paul  
