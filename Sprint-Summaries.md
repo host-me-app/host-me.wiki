@@ -16,7 +16,7 @@ I have disabled the video call button when user is offline such that he is not a
 ### Paul  
 
 ### Scott  
-
+About halfway through the week, I realized my task of creating a new fragment and adapter to view the apartments created by the logged in user would be too large to finish by the end of the sprint, so I focused on finishing some of my smaller side tasks. I fixed the owner view to update immediately when  a user adds a new apartment, disabled the add form when lacking a network connection, and moved the logic of checking the network status into a utility class.
 ## host-me 11  
 (Nathan)
 
