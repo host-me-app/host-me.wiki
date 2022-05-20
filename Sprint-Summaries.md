@@ -16,6 +16,7 @@ I have disabled the video call button when user is offline such that he is not a
 ### Nathan  
 
 ### Paul  
+This week, I focused on the code as a whole. I re-read the code, fixed some small bugs I encountered and identified the bigger ones that we'll have to fix, I reformatted and cleaned up some parts of the code. Finally, I spent most of the time adding tests to increase the coverage of the application to make sure it works as expected. I reached 90% coverage!
 
 ### Scott  
 About halfway through the week, I realized my task of creating a new fragment and adapter to view the apartments created by the logged in user would be too large to finish by the end of the sprint, so I focused on finishing some of my smaller side tasks. I fixed the owner view to update immediately when  a user adds a new apartment, disabled the add form when lacking a network connection, and moved the logic of checking the network status into a utility class.
