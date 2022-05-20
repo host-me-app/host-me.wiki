@@ -9,6 +9,8 @@ Scrum Master: Nathan
 
 ### Louise  
 
+This week my task was to be able to click on a notification to go to the Chat activity but I found out that it was rather complicated and I took a lot of time searching for things that didn’t worked. However I worked on anex tasks like not being able to send a null message and I also refactor/ modify my code in the chat activity so that now, you have one conversation per apartement you are interested in and not one conversation per user. I also manage to be able to click on a notification and then you go to the menu page but I didn’t have time to test that I didn’t interfere with the other notifications (like the notification for the call)
+
 ### Jules  
 I have disabled the video call button when user is offline such that he is not able to call everyone and make the app crash. I also debugged the images in the recyclerView of the apartments : when we clicked on it we had a different image displayed. The favorite section has bugs too when we used the filters on the apartments, it added/removed some of them in the favorite section, I managed to fix this (important) problem. 
 ### Nathan  
