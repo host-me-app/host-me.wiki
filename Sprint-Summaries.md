@@ -13,8 +13,10 @@ This week my task was to be able to click on a notification to go to the Chat ac
 
 ### Jules  
 I have disabled the video call button when user is offline such that he is not able to call everyone and make the app crash. I also debugged the images in the recyclerView of the apartments : when we clicked on it we had a different image displayed. The favorite section has bugs too when we used the filters on the apartments, it added/removed some of them in the favorite section, I managed to fix this (important) problem. 
-### Nathan  
 
+### Nathan
+This week I worked on the improvement of the reminders, the description of the notifications for the reminders is more precise, it adds a precision of time left like for example : "expires in 1 week" and a precision of which document expires for example: "Your salary slips expires..."
+notifications are shown for all documents. Also, when changing a date of expiration, it automatically remove the previously scheduled notifications.
 ### Paul  
 This week, I focused on the code as a whole. I re-read the code, fixed some small bugs I encountered and identified the bigger ones that we'll have to fix, I reformatted and cleaned up some parts of the code. Finally, I spent most of the time adding tests to increase the coverage of the application to make sure it works as expected. I reached 90% coverage!
 
