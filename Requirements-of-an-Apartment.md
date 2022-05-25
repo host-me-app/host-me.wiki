@@ -13,10 +13,9 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `string` kitchen
 - `string` laundry
 - `boolean` pets allowed
-- `array[Bitmap]` preview photos
-  - `string` image path `format: apartments/{proprietor_name_room}`
+- `string` image path `format: apartments/{proprietor_name_room}`
 
-`image path` is the actual field stored in the Firebase document and references the directory of `preview photos` that will be stored in the `Listing` object.
+`image path` is the actual field stored in the Firebase document and references the directory of `preview photos` that will be displayed for an apartment.
 ## Administrative Data
 - `boolean` available
 - `string` proprietor
@@ -25,6 +24,7 @@ This page serves to document the structure of a HostMe residence listing in a mo
 - `number` security deposit
 - `number` lease duration (months)
 - `timestamp` current lease start date
+- `string` document ID
 
 The `available` and `current lease start date` fields are mutually exclusive: there will only be a lease timestamp
 if the apartment is currently unavailable.
