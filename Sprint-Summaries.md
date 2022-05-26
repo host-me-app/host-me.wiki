@@ -15,7 +15,7 @@ Scrum Master: Louise
 ### Paul  
 
 ### Scott  
-
+This week I finally addressed an architectural change that had been in our backlog for nearly a month. To make more cost-efficient updates to the owned-apartment view, I combined the `Apartment` and `Listing` data models so newly added listings could be directly inserted into the adapter. The change didn't take too many hours, but the slew of CI updates/ issues took and equal amount of time to address. After this, I continued to implement an adapter for owned apartments that supports deletion of owned listings.
 ## host-me 12  
 (Louise)
 # Sprint 11
