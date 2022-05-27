@@ -10,7 +10,9 @@ Scrum Master: Louise
 This week I have made researches about how to cache images on Android studio. After that I was able to implement a caching method to have access to our favorites apartments when we are offline. I also changed all the display of the display apartments to separate the elements into different LinearLayout for the next implementation : the possibility to see multiple images of the same apartment when we click on it. I also makde changes for the consistency of the UI.  
 ### Louise  
 This week was kind of difficult. I found out that we had a problem with the notifications when the app is on the background because the fonction that we use to go from notifications to activities was only called when the app is on foreground. I spend half of my week just searching for informations and trying a bunch of different solutions that didn't seemed to work but I manage to find a solution at the end of the week so now the notifications for call and messages are working well onbackground and on foreground.
+
 ### Nathan 
+This week I worked on the UI of the wallet, for consistency of the app I used card views as the main model since it is used in other activities. I added some tests but the difficulty of this week was to refractor the legacy code that came from the previous UI and to refractor some class to include the new layout.
 
 ### Paul  
 This week I fixed permission requests and answers on all fragments/activities. I added tests on fragments that launch an `Intent` and are waiting for a result to increase coverage. I also implemented the ability to share uploaded documents to apartment owners via the chat feature. Finally, I added the possibility to upload several images for the same apartment in the form when the user wants to rent his.
