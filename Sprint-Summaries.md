@@ -13,6 +13,7 @@ This week was kind of difficult. I found out that we had a problem with the noti
 ### Nathan 
 
 ### Paul  
+This week I fixed permission requests and answers on all fragments/activities. I added tests on fragments that launch an Intent and are waiting for a result to increase coverage. I also implemented the ability to share uploaded documents to apartment owners via the chat feature. Finally, I added the possibility to upload several images for the same apartment in the form when the user wants to rent his.
 
 ### Scott  
 This week I finally addressed an architectural change that had been in our backlog for nearly a month. To make more cost-efficient updates to the owned-apartment view, I combined the `Apartment` and `Listing` data models so newly added listings could be directly inserted into the adapter. The change didn't take too many hours, but the slew of CI updates/ issues took and equal amount of time to address. After this, I continued to implement an adapter for owned apartments that supports deletion of owned listings.
