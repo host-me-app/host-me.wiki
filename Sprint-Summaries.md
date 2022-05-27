@@ -9,8 +9,8 @@ Scrum Master: Louise
 ### Jules  
 
 ### Louise  
-
-### Nathan  
+This week was kind of difficult. I found out that we had a problem with the notifications when the app is on the background because the fonction that we use to go from notifications to activities was only called when the app is on foreground. I spend half of my week just searching for informations and trying a bunch of different solutions that didn't seemed to work but I manage to find a solution at the end of the week so now the notifications for call and messages are working well onbackground and on foreground.
+### Nathan 
 
 ### Paul  
 
