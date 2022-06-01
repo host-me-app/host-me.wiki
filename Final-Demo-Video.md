@@ -27,3 +27,10 @@ They search on the web and find a video presentation for the app.
 * you receive a message from someone that is interested by your place
 
 ## end ##
+
+### Script (Scott)
+_Welcome to Host Me, the premier platform for finding a residence in Lausanne. To show you our app, today we'll be following the apartment hunt of a new user, Reagan, who will soon be coming to EPFL._  
+
+_When Reagan logs into HostMe, she's brought to the most important tool in her search - the HostMe search tool. Here she can browse apartments and filter them by many important metrics such as price, location, and floor space. Since Reagan knows the address of her campus, she filters for apartments in nearby postal codes. It seems like this apartment is rather nice, and not too expensive, so she 'favorites' it and clicks in to find out more._  
+
+__
